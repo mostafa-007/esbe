@@ -1,0 +1,35 @@
+THEME SCREENSHOT INSTRUCTIONS
+==============================
+
+WordPress requires a screenshot.png file (1200x900px) to display in the theme selection screen.
+
+HOW TO CREATE YOUR SCREENSHOT:
+
+1. Once your site is live with content, visit the homepage
+
+2. Take a full-page screenshot showing:
+   - Header with logo and navigation
+   - Hero section
+   - Part of the content below (programs/features section)
+
+3. Crop/resize the image to exactly 1200x900 pixels
+
+4. Save as: screenshot.png
+
+5. Place in the theme root folder (same level as style.css)
+
+RECOMMENDED TOOLS:
+- Mac: Cmd+Shift+4 for screenshots, then use Preview to resize
+- Windows: Snipping Tool, then resize in Paint
+- Online: photopea.com or canva.com for resizing
+
+TIPS:
+- Make sure the screenshot shows your best content
+- Include the header to show branding
+- Ensure text is readable
+- Use your actual website, not a placeholder
+
+Once created, the screenshot will appear in:
+Appearance → Themes (in WordPress admin)
+
+This helps you and your team quickly identify the theme.
